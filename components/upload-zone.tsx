@@ -13,7 +13,6 @@ import {
 import {
   ArrowRight,
   Bell,
-  Lock,
   Sparkles,
   Upload,
 } from "lucide-react";
@@ -22,14 +21,12 @@ interface UploadZoneProps {
   onFileUpload: (file: File) => void;
   onLoadSample: () => void;
   extractionState: ExtractionState;
-  error: string | null;
 }
 
 export function UploadZone({
   onFileUpload,
   onLoadSample,
   extractionState,
-  error,
 }: UploadZoneProps) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -41,15 +38,6 @@ export function UploadZone({
   const handleFile = (file: File) => {
     if (!file || isBusy) return;
     onFileUpload(file);
-  };
-
-  const handleDrop = (e: React.DragEvent<HTMLDivElement>) => {
-    e.preventDefault();
-    setIsDragging(false);
-    const file = e.dataTransfer.files?.[0];
-    if (file) {
-      handleFile(file);
-    }
   };
 
   return (

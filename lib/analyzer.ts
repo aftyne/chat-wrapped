@@ -17,7 +17,6 @@ import {
 import { isOmittedOrSystemPlaceholder } from "./parser";
 
 // Hoisted module-level regexes and formatters
-const SHORT_TRIM_PUNCT_REGEX = /^[<>]+|[<>]+$|[.!?,]+$/g;
 const OMITTED_KEYWORD_REGEX =
   /\bomitted\b|\bdeleted\b|\bmissed\b|\bnull\b|\bdisertakan\b/i;
 
