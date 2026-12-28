@@ -195,7 +195,6 @@ export default function HomePage() {
             onFileUpload={handleFileUpload}
             onLoadSample={handleLoadSample}
             extractionState={extractionState}
-            error={error}
           />
         )}
       </div>

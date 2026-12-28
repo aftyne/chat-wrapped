@@ -3,7 +3,7 @@
 import React from "react";
 import { ChatWrappedAnalysis } from "@/lib/types";
 import { LotusBowlDoodle } from "@/components/ui/doodles";
-import { ArrowRight, Download, Share2, Sparkles } from "lucide-react";
+import { ArrowRight, Share2, Sparkles } from "lucide-react";
 
 const BG_MAP = {
   lavender: "bg-lavender",

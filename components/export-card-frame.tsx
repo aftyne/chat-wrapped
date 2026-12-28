@@ -39,7 +39,7 @@ export function ExportCardFrame({
       style={{
         boxSizing: "border-box",
         fontFamily:
-          "var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, sans-serif",
+          "var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif",
       }}
     >
       {/* 1. Soft Pastel Gradient Glows */}
